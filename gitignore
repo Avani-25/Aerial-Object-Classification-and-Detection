@@ -1,0 +1,33 @@
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Datasets (too large for GitHub; link them in the README instead)
+data/
+
+# YOLO training runs and base weights
+models/yolo_runs/
+runs/
+yolov8n.pt
+
+# Intermediate model checkpoints (duplicates of the best model)
+models/*.keras
+models/*.h5
+!models/best_model.keras
+
+# Keep the final deliverables
+!models/best_model_info.json
+!models/yolov8_best.pt
+
